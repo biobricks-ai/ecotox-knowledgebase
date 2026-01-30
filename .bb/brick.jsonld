@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "ecotox-knowledgebase",
+  "description": "The EPA ECOTOX Knowledgebase is a comprehensive database providing information on adverse effects of single chemical stressors to ecologically relevant aquatic and terrestrial species.",
+  "keywords": ["toxicology", "ecotoxicology", "environment", "chemicals", "epa"],
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "various ecotoxicity protocols",
+  "variableMeasured": ["LC50", "EC50", "NOEC", "LOEC"]
+}

@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "columns": [
+    {
+      "name": "cas_number",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number of the chemical",
+      "dataType": "string"
+    },
+    {
+      "name": "chemical_name",
+      "@type": "schema:name",
+      "description": "Name of the chemical",
+      "dataType": "string"
+    },
+    {
+      "name": "chemical_group",
+      "@type": "schema:Text",
+      "description": "EPA Chemical Group",
+      "dataType": "string"
+    },
+    {
+      "name": "dtxsid",
+      "@type": "schema:identifier",
+      "description": "DSSTox Substance ID",
+      "dataType": "string"
+    },
+    {
+      "name": "species_latin",
+      "@type": "obo:OBI_0100026",
+      "description": "Scientific name of the species",
+      "dataType": "string"
+    },
+    {
+      "name": "species_common",
+      "@type": "schema:name",
+      "description": "Common name of the species",
+      "dataType": "string"
+    },
+    {
+      "name": "endpoint",
+      "@type": "obo:BAO_0000179",
+      "description": "Toxicity endpoint (e.g. LC50, NOEC)",
+      "dataType": "string"
+    },
+    {
+      "name": "effect",
+      "@type": "obo:OBA_0000001",
+      "description": "Observed effect",
+      "dataType": "string"
+    },
+    {
+      "name": "measurement",
+      "@type": "schema:Text",
+      "description": "Specific measurement recorded",
+      "dataType": "string"
+    },
+    {
+      "name": "concentration_mean",
+      "@type": "schema:value",
+      "description": "Mean concentration or dose value",
+      "dataType": "string"
+    },
+    {
+      "name": "concentration_unit",
+      "@type": "schema:unitCode",
+      "description": "Unit of the concentration or dose",
+      "dataType": "string"
+    },
+    {
+      "name": "observation_duration_mean",
+      "@type": "schema:duration",
+      "description": "Mean duration of observation",
+      "dataType": "string"
+    },
+    {
+      "name": "observation_duration_unit",
+      "@type": "schema:unitCode",
+      "description": "Unit of observation duration",
+      "dataType": "string"
+    },
+    {
+      "name": "study_duration_mean",
+      "@type": "schema:duration",
+      "description": "Mean duration of the study",
+      "dataType": "string"
+    },
+    {
+      "name": "study_duration_unit",
+      "@type": "schema:unitCode",
+      "description": "Unit of study duration",
+      "dataType": "string"
+    },
+    {
+      "name": "test_location",
+      "@type": "schema:location",
+      "description": "Location type of the test (e.g. Lab, Field)",
+      "dataType": "string"
+    },
+    {
+      "name": "media_type",
+      "@type": "schema:Text",
+      "description": "Media type (e.g. Fresh water, Soil)",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string (placeholder)",
+      "dataType": "string"
+    }
+  ]
+}

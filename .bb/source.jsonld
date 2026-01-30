@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "EPA ECOTOX Knowledgebase ASCII Download",
+  "url": "https://gaftp.epa.gov/ecotox/",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "US Environmental Protection Agency",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "citation": "U.S. EPA. 2026. ECOTOX User Guide: ECOTOXicology Knowledgebase System. Version 5.0. Available: https:/www.epa.gov/ecotox/"
+}
